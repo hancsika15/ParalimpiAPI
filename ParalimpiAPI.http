@@ -1,0 +1,6 @@
+@ParalimpiAPI_HostAddress = http://localhost:5250
+
+GET {{ParalimpiAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
